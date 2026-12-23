@@ -9,9 +9,15 @@
         header { background: #d35400; color: white; text-align: center; padding: 2rem; }
         h1 { margin: 0; font-size: 2.5rem; }
         .tagline { font-style: italic; }
-        section { padding: 2rem; max-width: 800px; margin: auto; }
-        .hero { text-align: center; background: #fdebd0; padding: 3rem 1rem; }
+        section { padding: 2rem; max-width: 900px; margin: auto; }
+        .hero { text-align: center; background: #fdebd0; padding: 2rem 1rem; }
+        .gallery { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin: 2rem 0; }
+        .gallery img { width: 280px; height: 200px; object-fit: cover; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
         .contact { background: #f4f4f4; padding: 1.5rem; border-radius: 8px; }
+        .hours { background: white; padding: 1rem; border-radius: 8px; }
+        .hours li { margin: 0.5rem 0; font-size: 1.1rem; }
+        .map-container { margin: 2rem 0; text-align: center; }
+        .btn { display: inline-block; background: #d35400; color: white; padding: 0.8rem 1.5rem; text-decoration: none; border-radius: 5px; margin-top: 1rem; }
         footer { text-align: center; padding: 1rem; background: #d35400; color: white; }
         a { color: #d35400; }
     </style>
@@ -23,11 +29,16 @@
     </header>
     <div class="hero">
         <h2>Des pains et pâtisseries frais chaque jour</h2>
-        <p>Bienvenue chez Habela, votre nouvelle boulangerie-pâtisserie artisanale au cœur de Saint-Laurent-du-Var.</p>
+        <p>Bienvenue chez Habela, votre nouvelle boulangerie-pâtisserie artisanale.</p>
     </div>
     <section>
-        <h2>Notre histoire</h2>
-        <p>Ouverte en 2026, Habela vous propose des produits faits maison avec passion : pains traditionnels, viennoiseries croustillantes et pâtisseries gourmandes.</p>
+        <h2>Nos produits</h2>
+        <div class="gallery">
+            <img src="https://thumbs.dreamstime.com/b/baked-goods-butter-buns-french-baguette-croissant-bread-220700529.jpg" alt="Pains et viennoiseries">
+            <img src="https://bakefromscratch.com/wp-content/uploads/2023/11/French-Bread-0756-KCweb-696x522.jpg" alt="Baguette traditionnelle">
+            <img src="https://parisbaguette.com/wp-content/uploads/2025/01/2024_0910_ParisBaguette_DW9_6560-1024x683.jpg" alt="Croissants et pâtisseries">
+        </div>
+
         <h2>Nos spécialités</h2>
         <ul>
             <li>Baguettes traditionnelles</li>
@@ -35,12 +46,29 @@
             <li>Pâtisseries du jour</li>
             <li>Snacking salé et sucré</li>
         </ul>
+
         <div class="contact">
             <h2>Nous trouver</h2>
             <p><strong>Adresse :</strong> 39 Rue Desjoberts, 06700 Saint-Laurent-du-Var</p>
             <p><strong>Téléphone :</strong> 06 70 12 66 99</p>
-            <p><strong>Horaires :</strong> Mardi au Samedi 6h-19h15, Dimanche 6h-14h (horaires approximatifs, à confirmer)</p>
-            <p>Venez nous rendre visite !</p>
+
+            <div class="hours">
+                <h3>Horaires d'ouverture</h3>
+                <ul>
+                    <li><strong>Lundi :</strong> Fermé</li>
+                    <li><strong>Mardi – Samedi :</strong> 6h00 – 19h15</li>
+                    <li><strong>Dimanche :</strong> 6h00 – 14h00</li>
+                </ul>
+            </div>
+
+            <div class="map-container">
+                <h3>Plan d'accès</h3>
+                <iframe width="100%" height="300" style="border:0; border-radius:8px;" 
+                    src="https://maps.google.com/maps?q=39+Rue+Desjoberts,+06700+Saint-Laurent-du-Var&output=embed" 
+                    allowfullscreen loading="lazy"></iframe>
+                <br>
+                <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=39+Rue+Desjoberts,+06700+Saint-Laurent-du-Var" target="_blank">Obtenir l'itinéraire</a>
+            </div>
         </div>
     </section>
     <footer>
